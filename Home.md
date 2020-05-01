@@ -1,1 +1,1 @@
-Welcome to the HRMAn wiki!
+Welcome to the HRMAn wiki! I forked HRMAn-Org/HRMAn to add a wiki and doc folder with info like system-requirements, tips/tricks etc. - Bill Day  Chemistry Dept Duke Univ [Chemistry Dept, Duke Univ in Durham, NC USA](www.chem.duke.edu) You can click on wiki topics to the right. Just ask if you want to edit/add topics yourself!
